@@ -2,6 +2,7 @@ import time
 import os
 import streamlit as st
 import pickle
+import gzip
 import pandas as pd
 import requests
 
@@ -49,9 +50,11 @@ def recommend(movie):
         return [], []
 
 try:
-    movies_dict = pickle.load(open('movie_dict.pkl', 'rb'))
+    with open('movie_dict.pkl', 'rb') as movie_dict_file:
+        movies_dict = pickle.load(movie_dict_file)
     movies = pd.DataFrame(movies_dict)
-    similarity = pickle.load(open('similarity.pkl', 'rb'))
+    with gzip.open('similarity.pkl.gz', 'rb') as similarity_file:
+        similarity = pickle.load(similarity_file)
 except FileNotFoundError as e:
     st.error(f"Required data file not found: {e}")
     st.stop()

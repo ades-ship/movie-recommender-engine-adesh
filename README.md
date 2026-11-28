@@ -10,6 +10,10 @@ APPLICATION :
 
 For running application on local host :-  streamlit run app.py
 
+The preprocessed movie dataset is stored in `movies.pkl`. To regenerate the
+application data files, run `python generate_pickles.py`. This creates
+`movie_dict.pkl` and the gzip-compressed similarity pickle `similarity.pkl.gz`.
+
 HERE IS THE LINK FOR APPLICATION
 https://share.streamlit.io/ades-ship/movie-recommender-engine-adesh/app.py
 ![movieRecommenderSystem1](https://user-images.githubusercontent.com/81346064/231226719-201b5cdf-5543-4071-a8a4-0a339bb182ab.png)

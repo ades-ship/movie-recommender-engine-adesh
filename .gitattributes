@@ -1,6 +1,1 @@
-*.pkl filter=lfs diff=lfs merge=lfs -text
-*.PKL filter=lfs diff=lfs merge=lfs -text
 *.png filter=lfs diff=lfs merge=lfs -text
-similarity.pkl filter=lfs diff=lfs merge=lfs -text
-[[:space:]]movie_dict.pkl filter=lfs diff=lfs merge=lfs -text
-movies.pkl filter=lfs diff=lfs merge=lfs -text
